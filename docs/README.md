@@ -1,17 +1,31 @@
 # Marker Toolbox
 
-Marker Toolbox allows you to import a **Adobe Premiere** `CSV`, **Vimeo** `CSV`, **Wipster** `CSV`, **Dropbox Replay** `JSON`, **Frame.io** `FIOJSON` (including from the [V4 Beta](https://frame.io/v4)), **Timecode+** `TSV` & **Text Comments** into Apple's [Final Cut Pro](https://www.apple.com/final-cut-pro/), Blackmagic's [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) and [Avid Media Composer](https://www.avid.com/media-composer).
+Turn a client’s notes into markers you can check, edit and send to your timeline. Marker Toolbox 2.0 works on its own or inside Final Cut Pro, including Final Cut Pro for Creator Studio.
 
-You can even get OpenAI's **ChatGPT** to help interpret your Text Comments - which is perfect for handling emails from clients!
+[Read the guide](/how-to-use/) · [Check compatibility](/system-requirements/) · [View on the Mac App Store](/buy/)
 
-> [:icon-desktop-download: Click here to **buy** on the Mac App Store](/buy/)
+## Try it with two notes
 
-![](static/homepage.png)
+Paste these lines into the notes editor and click **Process Locally**.
 
-If you're emailed a simple list of changes, you can use our powerful algorithm to transform this list into markers locally.
+```text
+00:12 Trim the opening shot
+01:05 Bring up the dialogue
+Keep the music low under this line
+```
 
-However, if you have a more complex email of conversational notes, you can get OpenAI's ChatGPT to help translate the email into markers!
+The table shows two markers. The last line stays with the second marker. Select a row to check its timing, or select several to change the marker type or shift them together.
 
-You can even import a Clip, Multicam Clip, Compound Clip or Synchronised Clip from Final Cut Pro into Marker Toolbox, apply markers to it, and bring it back to Final Cut Pro!
+## Bring in feedback from your team
 
-You can learn more about how it works [here](/how-to-use/).
+Open a Frame.io `.fiojson` file from Finder, import Dropbox Replay JSON, or pick a version from a Vimeo or Wipster CSV. You can also import Premiere Pro, Marker Data and Cubase/Nuendo CSV files, Timecode+ TSV, movie chapters and Final Cut Pro XML.
+
+## Choose how to process notes
+
+The offline parser works without an account. For conversational notes, you can use Apple Intelligence on an eligible Mac, connect your own AI provider or copy a prompt and paste a JSON reply. [See what stays on your Mac and what you choose to share](/privacy/).
+
+## Take markers into the edit
+
+Apply markers to an existing Final Cut Pro clip or create a compound clip. Choose how long comment titles appear, hide overlays, or save a Resolve EDL or Avid marker text file.
+
+This guide covers version 2.0. Check the version shown in the [Mac App Store](/buy/) if your controls look different.

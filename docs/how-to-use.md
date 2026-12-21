@@ -1,495 +1,93 @@
-# How To Use
+# How to use Marker Toolbox 2.0
 
-You can use **Marker Toolbox** as either a standalone application (useful if you're exporting to DaVinci Resolve or Avid Media Composer) or as a **Workflow Extension** in Apple's Final Cut Pro.
+Open Marker Toolbox from Applications or from the Extensions menu in Final Cut Pro. Both use the same workspace. If you are upgrading, start with the [installation guide](/installation/).
 
-![](static/install.png)
+## Turn notes into markers
 
----
+1. In the Inspector, set **Frame Rate** to match the edit. Check **Drop Frame** for projects that use it.
+2. Paste your notes into the text editor. Try the example below.
+3. Choose **Process Locally**. Check the table for skipped lines and confirm the first and last marker positions.
 
-### Workflow Extension
-
-Once [installed](/installation/) you can access Marker Toolbox from the **Workflow Extension** button in Final Cut Pro:
-
-![](static/workflow-extension-button.png)
-
-...or via the **Window > Extensions** menubar:
-
-![](static/workflow-extension-menu.png)
-
-The first time you launch Marker Toolbox it will look like this:
-
-![](static/fresh-install.png)
-
----
-
-### Convert Dropbox Replay JSON to Markers
-
-This feature allows you to easily import Dropbox Replay `JSON` files as markers and titles in Final Cut Pro.
-
-Drawn annotations in Dropbox Replay also come across to Final Cut Pro:
-
-![](static/dropbox-replay-annotations.png)
-
-You can export a Dropbox Replay `JSON` file by clicking the **Export Comments** button, then selecting `JSON`:
-
-![](static/dropbox-replay.png)
-
-Once exported, simply drag the `JSON` file into the drop zone, or click the **Select File** button:
-
-![](static/top-section.png)
-
-Assuming the `JSON` is correct and valid, the draggable icon on the bottom of the interface will now be green:
-
-![](static/drag.png)
-
-You can now drag this green icon into your Final Cut Pro timeline or browser.
-
-Alternatively, you can also click the **Save File** button, and export a:
-
-- Final Cut Pro `FCPXML`
-- Resolve `EDL`
-- Avid Media Composer Marker Text.
-
-![](static/save-file.png)
-
-If you drag the icon to your timeline, a **Compound Clip** with all your markers will be added:
-
-![](static/timeline.png)
-
-You can then use the **Clip > Break Apart Clip Items** menubar item to break the Compound Clip into individual markers:
-
-![](static/break-apart-clip-items.png)
-
-This is handy because the individual markers will now be attached to the clips on the Primary Storyline, so that when you re-arrange clips, those markers will travel with them.
-
-![](static/timeline-break-apart.png)
-
-Back in the Workflow Extension if you click the **Settings** button, you can set the Frame Rate and what information is used for the Marker Name:
-
-![](static/top-settings.png)
-
-These settings allow you to add the Author, Replies and Date Added to the Marker name within Final Cut Pro, and the Timeline Index:
-
-![](static/marker-options-ticked.png)
-
-These settings should be applied **before** you import a `JSON`. If you change them, you should import your `JSON` again for the `FCPXML` to be updated.
-
----
-
-### Convert Frame.io FIOJSON to Markers
-
-This feature allows you to easily import Frame.io `FIOJSON` files as markers and titles in Final Cut Pro.
-
-Drawn annotations in Frame.io also come across to Final Cut Pro:
-
-![](static/frameio-annotations.png)
-
-You can export a Frame.io `FIOJSON` file by clicking the **Download** button, then selecting **Download for Final Cut Pro X 10.4.0 and later**:
-
-![](static/frameio-download.png)
-
-Once exported, simply drag the `FIOJSON` file into the drop zone, or click the **Select File** button:
-
-![](static/top-section.png)
-
-Assuming the `FIOJSON` is correct and valid, the draggable icon on the bottom of the interface will now be green:
-
-![](static/drag.png)
-
-You can now drag this green icon into your Final Cut Pro timeline or browser.
-
-Alternatively, you can also click the **Save File** button, and export a:
-
-- Final Cut Pro `FCPXML`
-- Resolve `EDL`
-- Avid Media Composer Marker Text.
-
-![](static/save-file.png)
-
-If you drag the icon to your timeline, a **Compound Clip** with all your markers will be added:
-
-![](static/timeline.png)
-
-You can then use the **Clip > Break Apart Clip Items** menubar item to break the Compound Clip into individual markers:
-
-![](static/break-apart-clip-items.png)
-
-This is handy because the individual markers will now be attached to the clips on the Primary Storyline, so that when you re-arrange clips, those markers will travel with them.
-
-![](static/timeline-break-apart.png)
-
-Back in the Workflow Extension if you click the **Settings** button, you can set the Frame Rate and what information is used for the Marker Name:
-
-![](static/top-settings.png)
-
-These settings allow you to add the Author, Replies and Date Added to the Marker name within Final Cut Pro, and the Timeline Index:
-
-![](static/marker-options-ticked.png)
-
-These settings should be applied **before** you import a `FIOJSON`. If you change them, you should import your `FIOJSON` again for the `FCPXML` to be updated.
-
----
-
-### Convert Vimeo CSV to Markers
-
-Vimeo uses the following CSV header:
-
-```
-"Video Version","#","Timecode","Name","Note","Reply","Date Added","Resolved"
+```text
+00:12 Shorten the opening
+01:05 Bring up the music
+Fade it out under the interview
+00:03:42:10 Check the caption
 ```
 
-This feature allows you to easily import Vimeo `CSV` as markers and titles in Final Cut Pro.
+You should see three markers. **Attach Continuation Lines** keeps the untimed third line with the music note. Start a new marker with another time. To read `6.12` as six minutes and twelve seconds, turn on **Allow Dot Separator** in the Inspector. Leave it off if decimals in your notes are easy to mistake for times.
 
-You can learn more about exporting `CSV` files from Vimeo [here](https://vimeo.zendesk.com/hc/en-us/articles/224818367-Video-review-page-).
+For each new import, Marker Toolbox starts with your saved defaults. Changing an import option can reprocess the source. If you have edited rows, check the **Reimport** notice first. Reimporting replaces table edits. **Undo** restores them.
 
-This functionality has been built into [CommandPost](https://commandpost.io) for a while, however we've improved upon it based on user feedback.
+## Open exported feedback
 
-Once exported, simply drag a `CSV` file into the drop zone, or click the **Select File** button:
+In the standalone app, choose **File → Open** or drop a file into the workspace. Opening several files together combines their markers in one table.
 
-![](static/top-section.png)
+- **Frame.io** — Export comments as `.fiojson`. In Finder, Control-click the file and choose **Open With → Marker Toolbox**. To change the double-click default for all files of this type, use **Get Info → Open with → Change All**. Set the frame rate to match the reviewed asset. Compare **Range In**, **Range Out** and **Duration** with the source, especially when a duration has no unit. The importer assumes frames for a bare duration.
+- **Dropbox Replay** — Import the exported `.json` file. Review replies, ranges and any warnings about drawings. If you need drawings, save or send the standalone compound clip and keep the accompanying media together.
+- **Vimeo and Wipster** — Import the original CSV. When it includes several versions, choose a specific **Version** in the Inspector or leave **All Versions** selected. Turn on **Ignore Resolved Comments** to skip completed threads and check the skipped count. Set the default in **Settings → General & Defaults**.
+- **Premiere Pro, Marker Data and Cubase/Nuendo** — Keep the original column headings and use UTF-8 CSV. See [supported layouts and examples](/faq/).
+- **Other sources** — Open a Timecode+ TSV, a text or Markdown file, an MP4, M4V or MOV with chapter metadata, or an FCPXML file or bundle. For an OBS recording, check that the recording actually contains chapter markers.
 
-Assuming the `CSV` is correct and valid, the draggable icon on the bottom of the interface will now be green:
+## Interpret conversational notes
 
-![](static/drag.png)
+If your client writes “two seconds after that cut” instead of a timecode, try an AI workflow. Review the [privacy choices](/privacy/) first. Check the results against the original message before sending markers to the edit.
 
-You can now drag this green icon into your Final Cut Pro timeline or browser.
+### Apple Intelligence
 
-Alternatively, you can also click the **Save File** button, and export a:
+On a supported Mac running macOS 26 or later, choose **Apple Intelligence** in the AI picker and click **Extract with AI**. If the model is unavailable, check **Settings → AI Providers** for its status. You can always use **Process Locally** for timed notes.
 
-- Final Cut Pro `FCPXML`
-- Resolve `EDL`
-- Avid Media Composer Marker Text.
+### Your own provider or server
 
-![](static/save-file.png)
+1. Open **Settings → AI Providers**. Find Claude (Anthropic), Codex (OpenAI), Gemini (Google), Grok (xAI) or **Custom OpenAI-Compatible**.
+2. For a custom server, enter its **Base URL** first. Use HTTPS for remote servers. Enter your own API key if required, click **Save** and choose a model. If needed, enter a custom model ID supplied by the service.
+3. Optionally click **Test Connection**. This uses a small test prompt and may incur a charge. It does not use your notes.
+4. In the workspace, select the provider, then choose **Extract with AI**. Review the destination on the first remote request for each provider and server. Confirm only if you have permission to share the notes.
 
-If you drag the icon to your timeline, a **Compound Clip** with all your markers will be added:
+### Manual Copy-Prompt / Paste-JSON
 
-![](static/timeline.png)
+1. Enter the notes and choose **Manual Copy-Prompt / Paste-JSON**. Click **Copy Prompt** and copy the prompt from the sheet.
+2. Paste it into a tool you trust. Copy the JSON reply back into the corresponding reply field in Marker Toolbox. For long notes, keep each numbered prompt and reply together.
+3. Check the marker count and any warnings. If the reply was cut short, get a complete reply or review which rows can be recovered. Only import with missing parts if you intend to leave those notes out.
 
-You can then use the **Clip > Break Apart Clip Items** menubar item to break the Compound Clip into individual markers:
+You can also open **Paste JSON** from the workspace. This workflow does not need an API key in Marker Toolbox.
 
-![](static/break-apart-clip-items.png)
+## Edit the marker table
 
-This is handy because the individual markers will now be attached to the clips on the Primary Storyline, so that when you re-arrange clips, those markers will travel with them.
+- Use **Find & Replace** (Option-Command-F in the app) to change comments, authors or both. Check the match count and use **Selection Only** to limit replacements.
+- Select rows and choose **Batch Actions → Marker Type** for Standard, To-Do, Completed or Chapter. The **Default Marker Type** in Settings applies when a marker has no explicit type.
+- Adjust **Author**, **Replies** and **Date Added** before importing. The **Email** option supplies the word “Email” when the author is missing. It does not remove email addresses from the text.
 
-![](static/timeline-break-apart.png)
+### Shift markers once
 
-Back in the Workflow Extension if you click the **Settings** button, you can set the Frame Rate and what information is used for the Marker Name:
+| Goal | What to do |
+| --- | --- |
+| Shift all displayed rows, including for Avid or Resolve | Clear any search filter if needed. Use **Batch Actions → Select All**, then **Add 10 Hours**, **Subtract 10 Hours** or **Offset by**. |
+| Correct only a later batch | Select those rows. **Offset by** accepts a signed frame count or timecode, such as `-00:00:02:00`. These edits change the table and can be undone. |
+| Leave the table unchanged and shift only Final Cut Pro output | Set **Timecode Offset** in the Inspector. Check the first marker preview before publishing FCPXML. |
 
-![](static/top-settings.png)
+For a sequence starting at ten hours, adding ten hours changes `01:30` to `10:01:30:00`. If you already shifted the rows, leave the Inspector offset at zero to avoid a second shift.
 
-These settings allow you to add the Author, Replies and Date Added to the Marker name within Final Cut Pro, and the Timeline Index:
+## Send to Final Cut Pro
 
-![](static/marker-options-ticked.png)
+In the standalone app, use **Settings → Final Cut Pro → Send To** to choose Automatic, Final Cut Pro or Final Cut Pro for Creator Studio. If several copies match, choose the intended destination when prompted. The Workflow Extension gives priority to its host.
 
-These settings should be applied **before** you import a `CSV`. If you change them, you should import your `CSV` again for the `FCPXML` to be updated.
+### Create a compound clip
 
----
+Use the send button, drag the prepared markers into Final Cut Pro, or use **Save → FCPXML Compound Clip**. Check the Inspector before exporting.
 
-### Convert Wipster CSV to Markers
+- **Show Comment Titles** adds text to the timeline. **Title Duration** controls how many frames the text is visible, independently of the marker range.
+- Choose **Gap Clip with Title** or **Title Clip with Marker**. Turn off **Show Comment Titles** to omit those titles.
+- **Hide Overlay Clips** disables the timecode and text overlays while keeping the compound clip’s markers. You can also set it in **Settings → General & Defaults**.
 
-Wipster uses the following CSV header:
+### Apply markers to an existing clip
 
-```
-Title,Version,Timecode,Thread Id,Comment Type,Reply,Created By,Creation Date & Time,Comment,Task Completed
-```
+Drag a single clip from Final Cut Pro into the clip drop zone. When the app reports **Single clip**, choose **Apply Markers to Clip**. Review any warnings, then choose **Send Back** or **Save**. Check timing on a copy first, especially for multicam clips and sources whose timecode starts above zero. If you change markers or output options, apply them again before sending.
 
-This feature allows you to easily import a Wipster `CSV` as markers and titles in Final Cut Pro.
+Final Cut Pro does not tell Marker Toolbox when an import finishes. Wait until the import is complete and any referenced media is secure before removing files from **Staged Exports**.
 
-You can export a `CSV` from Wipster, by clicking the **Download** button on your video, then the **Export CSV** option.
+## Save for another editor
 
-![_Screenshot of Wipster_](static/wipster.png)
+Open **Save** and choose **DaVinci Resolve EDL**, **Avid Media Composer Markers (TXT)** or **Premiere Pro Marker CSV**. For review and handover, try **CSV with Notes**, **Markdown Table**, **YouTube Chapters** or **PDF Contact Sheet** with a reference movie.
 
-You can learn more about exporting `CSV` files from Wipster [here](https://intercom.help/wipster-support/en/articles/3350841-can-i-print-out-the-comments-on-my-video-or-image).
-
-Once exported, simply drag a `CSV` file into the drop zone, or click the **Select File** button:
-
-![](static/top-section.png)
-
-Assuming the `CSV` is correct and valid, the draggable icon on the bottom of the interface will now be green:
-
-![](static/drag.png)
-
-You can now drag this green icon into your Final Cut Pro timeline or browser.
-
-Alternatively, you can also click the **Save File** button, and export a:
-
-- Final Cut Pro `FCPXML`
-- Resolve `EDL`
-- Avid Media Composer Marker Text.
-
-![](static/save-file.png)
-
-If you drag the icon to your timeline, a **Compound Clip** with all your markers will be added:
-
-![](static/timeline.png)
-
-You can then use the **Clip > Break Apart Clip Items** menubar item to break the Compound Clip into individual markers:
-
-![](static/break-apart-clip-items.png)
-
-This is handy because the individual markers will now be attached to the clips on the Primary Storyline, so that when you re-arrange clips, those markers will travel with them.
-
-![](static/timeline-break-apart.png)
-
-Back in the Workflow Extension if you click the **Settings** button, you can set the Frame Rate and what information is used for the Marker Name:
-
-![](static/top-settings.png)
-
-These settings allow you to add the Author, Replies and Date Added to the Marker name within Final Cut Pro, and the Timeline Index:
-
-![](static/marker-options-ticked.png)
-
-These settings should be applied **before** you import a `CSV`. If you change them, you should import your `CSV` again for the `FCPXML` to be updated.
-
----
-
-### Convert Adobe Premiere CSV to Markers
-
-Adobe Premiere uses the following CSV header:
-
-```
-Start Time,End Time,Text,Layer ID
-```
-
-This feature allows you to easily import a Adobe Premiere `CSV` as markers and titles in Final Cut Pro.
-
-You can learn more about exporting `CSV` files from Adobe Premiere [here](https://helpx.adobe.com/au/premiere-pro/using/export-text-captions.html).
-
-Once exported, simply drag a `CSV` file into the drop zone, or click the **Select File** button:
-
-![](static/top-section.png)
-
-Assuming the `CSV` is correct and valid, the draggable icon on the bottom of the interface will now be green:
-
-![](static/drag.png)
-
-You can now drag this green icon into your Final Cut Pro timeline or browser.
-
-Alternatively, you can also click the **Save File** button, and export a:
-
-- Final Cut Pro `FCPXML`
-- Resolve `EDL`
-- Avid Media Composer Marker Text.
-
-![](static/save-file.png)
-
-If you drag the icon to your timeline, a **Compound Clip** with all your markers will be added:
-
-![](static/timeline.png)
-
-You can then use the **Clip > Break Apart Clip Items** menubar item to break the Compound Clip into individual markers:
-
-![](static/break-apart-clip-items.png)
-
-This is handy because the individual markers will now be attached to the clips on the Primary Storyline, so that when you re-arrange clips, those markers will travel with them.
-
-![](static/timeline-break-apart.png)
-
-Back in the Workflow Extension if you click the **Settings** button, you can set the Frame Rate and what information is used for the Marker Name:
-
-![](static/top-settings.png)
-
-These settings should be applied **before** you import a `CSV`. If you change them, you should import your `CSV` again for the `FCPXML` to be updated.
-
----
-
-### Convert Timecode+ TSV to Markers
-
-TSV files have the following format:
-
-```
-NAME	Description	Apr 14 2023 02:48
-
-Time	Note
-00:01:06:00	Your note goes here
-```
-
-This feature allows you to easily import a [Timecode+](https://apps.apple.com/au/app/timecode-cameraman/id590534084) `TSV` file as markers and titles in Final Cut Pro.
-
-Simply drag a `TSV` file into the drop zone, or click the **Select File** button:
-
-![](static/top-section.png)
-
-Assuming the `TSV` is correct and valid, the draggable icon on the bottom of the interface will now be green:
-
-![](static/drag.png)
-
-You can now drag this green icon into your Final Cut Pro timeline or browser.
-
-Alternatively, you can also click the **Save File** button, and export a:
-
-- Final Cut Pro `FCPXML`
-- Resolve `EDL`
-- Avid Media Composer Marker Text.
-
-![](static/save-file.png)
-
-If you drag the icon to your timeline, a **Compound Clip** with all your markers will be added:
-
-![](static/timeline.png)
-
-You can then use the **Clip > Break Apart Clip Items** menubar item to break the Compound Clip into individual markers:
-
-![](static/break-apart-clip-items.png)
-
-This is handy because the individual markers will now be attached to the clips on the Primary Storyline, so that when you re-arrange clips, those markers will travel with them.
-
-![](static/timeline-break-apart.png)
-
-Back in the Workflow Extension if you click the **Settings** button, you can set the Frame Rate and what information is used for the Marker Name:
-
-![](static/top-settings.png)
-
-These settings allow you to add the Author, Replies and Date Added to the Marker name within Final Cut Pro, and the Timeline Index:
-
-![](static/marker-options-ticked.png)
-
-These settings should be applied **before** you import a `TSV`. If you change them, you should import your `TSV` again for the `FCPXML` to be updated.
-
----
-
-### Convert Text Comments to Markers
-
-This feature allows you to easily convert random text comments into Markers.
-
-This is handy if your client refuses to use Vimeo Review, Dropbox Replay or Frame.io, and sends email comments or text messages instead.
-
-If the feedback is well organised, then you can use the **Process Comments Locally** button to easily translate any time values into timecode.
-
-![](static/process-comments-locally.png)
-
-This process uses a very simple algorithm that supports time formats like:
-
-```
-hh:mm:ss:ff - Comment
-mm:ss:ff - Comment
-1 hour - Comment
-1 hour 10mins 30secs 10frames - Comment
-I really like the shot at 250 frames
-Please remove the shot at 10 minutes
-```
-
-However, if you have a more complicated collection of feedback, you can use OpenAI's ChatGPT to process it. For example:
-
-![](static/email-comments.png)
-
-To use the ChatGPT functionality you'll need to supply your own [OpenAI API key](https://platform.openai.com/account/api-keys)..
-
-You can set up a OpenAI account for **free**, and you'll get a limited number of tokens. You can find OpenAI's pricing [here](https://openai.com/pricing).
-
-If you have a ChatGPT account, you can [get your API key here](https://platform.openai.com/account/api-keys).
-
-You can enter your OpenAI API Key in the Settings panel:
-
-![](static/enter-api-key.png)
-
-Pressing the **Get API Key** button in the user interface, will open up the same above link.
-
-Your API key is securely saved in [macOS's Keychain](https://support.apple.com/en-au/guide/keychain-access/kyca1083/mac).
-
-If you copy the API key from the OpenAI website, you can use the **Paste API Key** to paste it.
-
-If the API key is valid, you'll be pressed with this:
-
-![](static/valid-api-key.png)
-
-Depending on your security settings, you then may be prompted to enter your macOS password, so that Marker Toolbox can access the API stored in the Marker Toolbox can access the information stored within the **com.latenitefilms.MarkerToolbox.OpenAIAPIKey** keychain item. Click **Always Allow**.
-
-![](static/keychain-access.png)
-
-You can now use the **Process Comments with ChatGPT** button within Marker Toolbox to send text comments to ChatGPT.
-
-Depending on OpenAI's server load, this process can happen quickly, or take a few minutes.
-
-![](static/waiting.png)
-
-You can check the OpenAI Server Status [here](https://status.openai.com).
-
-Once complete, you can now drag the green icon into your Final Cut Pro timeline or browser.
-
-![](static/drag.png)
-
-Alternatively, you can also click the **Save File** button, and export a:
-
-- Final Cut Pro `FCPXML`
-- Resolve `EDL`
-- Avid Media Composer Marker Text.
-
-![](static/save-file.png)
-
-You can also customise the ChatGPT Model, Frame Rate and Prompt by clicking the **Settings** button:
-
-![](static/enter-api-key.png)
-
-The default ChatGPT Model is **gpt-3.5-turbo**. If you have access to **gpt-3.5-turbo-16k**, **gpt-4** or **gpt-4-32k** you can also select them.
-
-You can learn more about the various ChatGPT models [here](https://platform.openai.com/docs/models).
-
-The Frame Rate dropdown allows you to select the frame rate of your destination timeline/project. It's **25fps** by default.
-
-Finally, you can customise the ChatGPT prompt as required.
-
-The default prompt is:
-
-> ```
-> Your job is to convert human written notes about a single video edit from a client into JSON data for a video editor to action.
->
-> You should only ever reply with the JSON data. No further comments or explanation is required.
->
-> The JSON format should be as follows:
->
-> [{\"framecount\":\"<FrameCount>\",\"comment\":\"<Comment>\"},...]
->
-> The <FrameCount> value should never be below zero.
->
-> SMPTE timecode values (i.e. \"HH:MM:SS:FF\" for hours, minutes, seconds and frames), should be converted into a frame count.
->
-> The frame rate of all SMTPE timecode values, and frame explanations (i.e. '300 frames later') should be <FRAMERATE>.
->
-> For example, if I said the frame rate was 25fps, and the notes said:
->
-> 1sec: I really like this shot
-> 00:00:02 Please remove this shot
-> 1min 23sec Fix this window
-> 5 minute mark - Remove the cat
-> at ten minutes - Replace this shot
-> on frame 1 add a sound effect here
-> * i really like the shot at 6 seconds
-> * something really cool happens 10 seconds later
-> - insert monkey at 12 frames
->
-> Your reply should be:
->
-> [
-> {\"timestamp\":\"25\", \"comment\":\"I really like this shot\"},
-> {\"timestamp\":\"2\", \"comment\":\"Please remove this shot\"},
-> {\"timestamp\":\"2075\", \"comment\":\"Fix this window\"},
-> {\"timestamp\":\"7500\", \"comment\":\"Remove the cat\"},
-> {\"timestamp\":\"15000\", \"comment\":\"Replace this shot\"}
-> {\"timestamp\":\"1\", \"comment\":\"Add a sound effect here\"}
-> {\"timestamp\":\"150\", \"comment\":\"I really like the shot\"}
-> {\"timestamp\":\"400\", \"comment\":\"Something really cool happens\"}
-> {\"timestamp\":\"12\", \"comment\":\"Insert monkey\"}
-> ]
->
-> Please be careful about whether a timecode value is relative to the previous comment's timecode value (i.e. '10 seconds later') and calculate accordingly.
->
-> If there is a general note with no timecode or timing value, please use a 0 frame count value.
->
-> Please process the below notes:
->
-> <COMMENT>
-> ```
-
-You must include both the **`<FRAMERATE>`** and **`<COMMENT>`** in the prompt.
-
-Please be aware that ChatGPT can be fairly unpredictable, and each time you press the **Process Comments with ChatGPT** button you might slightly different results.
-
----
-
-### Apply Markers to Existing Final Cut Pro Clip
-
-To use this feature, follow the same steps as above, but instead of dragging the green icon or clicking the **Save File** button, drag in a **Clip**, **Multicam Clip**, **Synchronised Clip** or **Compound Clip** into the drop zone at the bottom of Marker Toolbox.
-
-Once done, the **Send back to Final Cut Pro** button will be enabled, and when you click it, Marker Toolbox will send back the clip to the select Final Cut Pro library in a new event, with Markers applied to the clip.
+[Common questions](/faq/) · [Get support](/support/)

@@ -1,48 +1,50 @@
-# Frequently Asked Questions
+# Frequently asked questions
 
-### Can I import my own CSV format?
+## Which CSV files can I import?
 
-Yes, but you need to match an existing CSV format that Marker Toolbox supports.
+Use UTF-8, keep the header row and include the columns for one of the layouts below. Additional columns can be present. Use a CSV exporter that quotes fields containing commas or line breaks.
 
-For example, here are some headers of the CSV formats we support:
+| Source | Recognised header example |
+| --- | --- |
+| Premiere Pro captions | `Start Time,End Time,Text,Layer ID` |
+| Premiere Pro markers | `Marker Name,Description,In,Out,Duration,Marker Type` |
+| Marker Data | `Marker Name,Marker Type,Notes,Marker Position` |
+| Cubase / Nuendo | `Track name,Timecode In,Timecode Out,Description,Length,Comment,Character,Dialogue` |
+| Vimeo | `Video Version,#,Timecode,Name,Note,Reply,Date Added,Resolved` |
+| Wipster | `Title,Version,Timecode,Thread Id,Comment Type,Reply,Created By,Creation Date & Time,Comment,Task Completed` |
 
-**Adobe Premiere:**
+For example, save the following as a UTF-8 `.csv` file and open it at the frame rate used by your edit.
+
+```text
+Marker Name,Marker Type,Notes,Marker Position
+Opening,Chapter,First shot,00:00:02:00
+Pick-up,To Do,"Check focus, then colour",00:00:12:00
 ```
-Start Time,End Time,Text,Layer ID
-```
 
-**Vimeo:**
-```
-"Video Version","#","Timecode","Name","Note","Reply","Date Added","Resolved"
-```
+**Marker Data** imports the name and notes separately. Final Cut Pro marker output uses the label and can use the author as the marker note. If you need to preserve separate Notes text, keep the original CSV and check **CSV with Notes** before sharing. Use CSV for Marker Data. The TSV importer expects a Timecode+ export.
 
-**Wipster:**
-```
-Title,Version,Timecode,Thread Id,Comment Type,Reply,Created By,Creation Date & Time,Comment,Task Completed
-```
+## Why do I see comments from an earlier cut?
 
----
+A Vimeo or Wipster export can include multiple video versions. Choose the version in the Inspector after importing. **Ignore Resolved Comments** filters completed notes separately. Check the skipped count before assuming a row is missing.
 
-### Why do we need to supply our own OpenAI API Key?
+## Why are my markers out of sync?
 
-To keep Marker Toolbox as a one-off payment on the Mac App Store, we have decided that if you want to use the ChatGPT features in Marker Toolbox, you'll need to supply your own API key.
+Check the source and project frame rates, drop-frame setting and start timecode. Premiere caption files can contain semicolons, so try the original export before editing punctuation. Apply to Clip measures the marker position from the clip start. If the first note uses absolute timecode `02:00:26:05` on a clip starting at `02:00:00:00`, compare a test marker at `00:00:26:05`. Verify the result on the target clip before adjusting the full batch.
 
-This is mainly for **privacy** reasons, as it means you have full control over your own personal OpenAI account - rather than having one OpenAI API Key for all Marker Toolbox users.
+**Batch Actions** changes row times for all exports. The Inspector’s **Timecode Offset** affects FCPXML only. [See how to apply an offset once](/how-to-use/).
 
-It also means that if your OpenAI account has access to new OpenAI features (such as `gpt-4-32k`), that aren't yet publicly available, you can use them with Marker Toolbox.
+## Can I work without an AI account?
 
-You can set up a **free** OpenAI account, which gives you **$5** in free credit that can be used during your **first 3 months**.
+Yes. **Process Locally** reads timecoded notes offline. Apple Intelligence works on [eligible Macs](/system-requirements/). **Manual Copy-Prompt / Paste-JSON** also works without a provider key in Marker Toolbox. You decide where to paste the prompt.
 
-After the first three months, OpenAI charges per 1000 tokens. You can think of tokens as pieces of words, where 1,000 tokens is about 750 words.
+## Does a cloud provider cost extra?
 
-Once you have a OpenAI account, you can generate API keys [here](https://platform.openai.com/account/api-keys).
+Cloud providers may bill your own API account for requests, including connection tests. Check your provider’s API pricing and limits. Never paste a key into your notes or a support message. [Review the privacy controls](/privacy/).
 
-You can learn more about OpenAI's pricing [here](https://openai.com/pricing).
+## Why does my app look different?
 
----
+Check the version in About. These instructions cover 2.0. If you are using 1.5.3, the provider picker, marker table and other controls may differ. Check [compatibility](/system-requirements/) and the [upgrade steps](/installation/).
 
-### Does this work with any iPhone/iPad Logging Apps?
+## How do I report an import problem?
 
-Yes, you can use third party iPhone apps, such as [Timecode+](https://apps.apple.com/app/id590534084).
-
-Simply **Share as Text** in the Timecode+ App, then use the **Paste** button in Marker Toolbox to paste the text, and then **Process Comments Locally**.
+Send the app version, macOS version, editor and edition, frame rate, starting timecode and expected versus actual marker position through [Support](/support/). Use a made-up example with the same headers. Keep private attachments, client notes and keys out of public issues.

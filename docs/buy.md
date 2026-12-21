@@ -1,27 +1,9 @@
-# Buy on Mac App Store
+# Buy Marker Toolbox
 
-> [:icon-desktop-download: Click here to **buy** on the Mac App Store](https://apps.apple.com/app/marker-toolbox/id6446810965)
+[View Marker Toolbox on the Mac App Store](https://apps.apple.com/app/marker-toolbox/id6446810965)
 
-**Marker Toolbox** is a one-time payment of **USD19.99**.
+Marker Toolbox is a one-time purchase. The store shows the price in your region and the current version. Check the [system requirements](/system-requirements/) before buying.
 
-There is currently **no free trial**, and it is only be available on the Mac App Store as a **one-time payment**.
+The offline parser works without an AI subscription. If you choose a cloud AI provider, you supply your own API key and that provider may charge you separately.
 
-You can find information about Educational Pricing [here](https://markertoolbox.io/educational/).
-
----
-
-## Unlock CommandPost
-
-CommandPost is **The Swiss Army Knife for Post Production Professionals**.
-
-It's an open source macOS application that makes your post production and editing life faster and lots more fun (everything is better with more buttons!). 🎛️
-
-It's been used for projects at **Netflix**, **Pixar** and extensively at the **BBC**. People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
-
-All of the 2024 and 2025 **Apple Worldwide Developer Conference (WWDC)** videos were graded using Tangent panels in Final Cut Pro controlled by CommandPost. 🥳
-
-After **9 years of free updates**, to ensure that CommandPost continues to be developed, improved, and stay open-source, we've decided that you need at least ONE paid LateNite application installed to use CommandPost moving forward - consider it "inner circle" software (i.e. only our mates get access to it).
-
-You can use **ScriptStar** to "unlock" CommandPost!
-
-![](/static/commandpost.png)
+[Educational pricing](/educational/) · [Installation](/installation/) · [Privacy](/privacy/)

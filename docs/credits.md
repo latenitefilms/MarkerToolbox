@@ -1,14 +1,16 @@
 # Credits
 
-Marker Toolbox has been thrown together by [Chris Hocking](https://github.com/latenitefilms) at [LateNite](https://latenitefilms.com).
+[Chris Hocking](https://github.com/latenitefilms) created Marker Toolbox at [LateNite Films](https://latenitefilms.com). [Matthew Skiles](https://matthewskiles.com/) designed the Marker Toolbox icon.
 
-Chris also created [CommandPost](https://commandpost.io), [BRAW Toolbox](https://brawtoolbox.io) and [Gyroflow Toolbox](https://gyroflowtoolbox.io).
+## Marker Toolbox 2.0
 
-The Marker Toolbox icon was designed by the amazing [Matthew Skiles](http://matthewskiles.com/).
+Thank you to the editors and contributors who shared examples and helped improve Marker Toolbox, including Moosefuel, Orlando Conde, Iain Anderson, KenHell, kamilchudacik, Matthieu Laclau, Knut Hake, samplue, PuzzleHead555, Vigneswaran Rajkumar, Steffan Andrews, Michael Angelo, Ben Bartlett, Matt Campbell, Kevin Luk and Stooovie.
 
-Marker Toolbox uses [TimecodeKit](https://github.com/orchetect/TimecodeKit) for Timecode Handling. Thanks [Steffan Andrews](https://github.com/orchetect)!
+Marker Toolbox uses FCPXMLKit under licence for Final Cut Pro XML. The app’s Acknowledgments include library credits and licence notices for [BigInt](https://github.com/leif-ibsen/BigInt), [SwiftTimecode](https://github.com/orchetect/swift-timecode), [CasePaths and CasePathsCore](https://github.com/pointfreeco/swift-case-paths) and [Swift Issue Reporting](https://github.com/pointfreeco/swift-issue-reporting).
 
-Marker Toolbox uses [CHCSVParser](https://github.com/davedelong/CHCSVParser). Thanks [davedelong](https://github.com/davedelong)!
+## Earlier versions
+
+Thanks to [Steffan Andrews](https://github.com/orchetect) for [TimecodeKit](https://github.com/orchetect/TimecodeKit) and [Dave DeLong](https://github.com/davedelong) for [CHCSVParser](https://github.com/davedelong/CHCSVParser). Their licence notices follow.
 
 ---
 
