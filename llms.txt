@@ -1,0 +1,16 @@
+﻿# Marker Toolbox
+
+> Turn a client’s notes into markers you can check, edit and send to your timeline. Marker Toolbox 2.0 works on its own or inside Final Cut Pro, including Final Cut Pro for Creator Studio.
+
+- [Marker Toolbox](https://markertoolbox.fcp.cafe/readme.md): Marker Toolbox
+- [Buy Marker Toolbox](https://markertoolbox.fcp.cafe/buy.md): View Marker Toolbox on the Mac App Store
+- [Educational Pricing](https://markertoolbox.fcp.cafe/educational.md): Educational institutions can get a 50% discount when they purchase 20 or more copies through Apple School Manager.
+- [System requirements](https://markertoolbox.fcp.cafe/system-requirements.md): A Mac with Apple silicon (arm64).
+- [Installation and upgrades](https://markertoolbox.fcp.cafe/installation.md): Check the system requirements and the version offered for your Mac on the Mac App Store.
+- [How to use Marker Toolbox 2.0](https://markertoolbox.fcp.cafe/how-to-use.md): Open Marker Toolbox from Applications or from the Extensions menu in Final Cut Pro. Both use the same workspace. If you are upgrading, start with the installation guide.
+- [Support](https://markertoolbox.fcp.cafe/support.md): If you run into any bugs, crashes, or you have a feature request, you can post an issue here.
+- [Frequently asked questions](https://markertoolbox.fcp.cafe/faq.md): Use UTF-8, keep the header row and include the columns for one of the layouts below. Additional columns can be present. Use a CSV exporter that quotes fields containing commas or line breaks.
+- [Release Notes](https://markertoolbox.fcp.cafe/release-notes.md): 🎉 Released:
+- [Clear data or uninstall](https://markertoolbox.fcp.cafe/uninstall.md): You can clear saved notes or remove an API key without uninstalling Marker Toolbox. The standalone app and Workflow Extension share data, so changes affect both.
+- [Credits](https://markertoolbox.fcp.cafe/credits.md): Chris Hocking created Marker Toolbox at LateNite Films. Matthew Skiles designed the Marker Toolbox icon.
+- [Privacy Policy](https://markertoolbox.fcp.cafe/privacy.md): Marker Toolbox 2.0.0 for Mac and its Final Cut Pro Workflow Extension
