@@ -1,5 +1,34 @@
 # Release Notes
 
+### v2.0.0 (26)
+
+**🎉 Released:**
+- Wednesday 23rd December 2026
+
+**🎉 New Features:**
+- Marker Toolbox now always uses Dark Mode to match Final Cut Pro. This includes the standalone app, Settings, sheets, popovers, panels and the Final Cut Pro Workflow Extension.
+- The Final Cut Pro Workflow Extension now has a control bar inside the window and switches to a compact layout as you make the window smaller.
+- You can now type a frame count directly into the Inspector or use the steppers to adjust it one frame at a time.
+
+**🔨 Improvements:**
+- We’ve redesigned the interface for macOS 26, removed the overlapping glass cards from the sidebar and increased the contrast of links and badges in Dark Mode.
+- File panels now open as dark sheets without blocking the rest of the app.
+- In **Settings → AI Providers**, select a provider on the left to see its settings on the right. The provider’s status updates as soon as you save or remove an API key.
+- If you used ChatGPT in Marker Toolbox v1.x, simply enter a new API key. Marker Toolbox no longer tries to import your old key, so you won’t see a prompt to unlock your login keychain to retrieve it.
+- You can safely replace a saved API key. Marker Toolbox asks for confirmation before removing a key.
+
+**🐞 Bug Fixes:**
+- Fixed an issue where the sidebar, Inspector and title bar could extend past the top or bottom of the window and cut off controls.
+- Restored the missing film icon beside **Apply to Clip** in the sidebar.
+- Fixed an issue that made the **Acknowledgements** hard to read in Dark Mode.
+- Fixed issues connecting to custom AI servers running locally or remotely. Empty workspaces no longer show a token estimate.
+- When you filter the table, **Find & Replace** now searches and replaces text in the same set of rows.
+- Fixed issues with **Undo** and exporting while you’re editing a table cell.
+- Warning banners and popovers in **Staged Exports** now fit within the available space.
+- Marker Toolbox now builds without warnings.
+
+---
+
 ### v2.0.0 (25)
 
 **🎉 Released:**
