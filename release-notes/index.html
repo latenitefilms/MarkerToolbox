@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851204117285">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851216500636">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../static/favicon.ico" />
-    <link href="../resources/css/retype.css?v=4.6.0.851204117285" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851216500636" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851204117285" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851216500636" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851204117285" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851216500636" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
@@ -293,6 +293,47 @@
 
                 <!-- Page content  -->
 <h1 id="release-notes">Release Notes</h1>
+<h3 id="v200-25">v2.0.0 (25)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Tuesday 22nd December 2026</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F389;</span> New Features:</strong></p>
+<ul>
+<li>You can now edit markers in a table before sending them to your timeline. Use <strong>Find &amp; Replace</strong> to clean up comments and author names across the whole table or just the selected rows. Thanks Chris Hocking!</li>
+<li>Open Frame.io <code translate="no" v-pre>.fiojson</code> files directly from Finder. Control-click a file and choose <strong>Open With → Marker Toolbox</strong>.</li>
+<li>Choose which version of a Vimeo or Wipster review to import and skip resolved comments. Thanks Moosefuel!</li>
+<li>Import Cubase and Nuendo CSV files, including dialogue and cue ranges. Thanks Ben Bartlett!</li>
+<li>Import marker names, types, notes and positions from Marker Data CSV files. Thanks Vigneswaran Rajkumar and Steffan Andrews!</li>
+<li>Change selected markers to Standard, To-Do, Completed or Chapter in one go. You can also set a default marker type. Thanks samplue and PuzzleHead555!</li>
+<li>Create title clips with markers, choose how many frames each comment stays visible, or hide the timecode and text overlays while keeping the markers. Thanks Knut Hake, kamilchudacik and Vigneswaran Rajkumar!</li>
+<li>Shift selected markers by a timecode or frame count, or add or subtract ten hours in one step. Batch changes apply to all exports. The Inspector’s <strong>Timecode Offset</strong> shifts only the FCPXML output. Thanks KenHell!</li>
+<li>Use Apple Intelligence on eligible Macs running macOS 26 or later, or choose Claude, Codex (OpenAI), Gemini, Grok or a custom OpenAI-compatible server. Thanks Stooovie!</li>
+<li>With <strong>Manual Copy-Prompt / Paste-JSON</strong>, you can copy a prompt into your preferred AI tool and paste the JSON reply back into Marker Toolbox without setting up an API key in the app. Thanks Kevin Luk!</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F528;</span> Improvements:</strong></p>
+<ul>
+<li>We’ve rewritten Marker Toolbox in Swift 6 and SwiftUI. The standalone app and the Final Cut Pro Workflow Extension now share the same editing workspace.</li>
+<li>The offline parser keeps continuation lines with the previous timed comment. Turn on <strong>Allow Dot Separator</strong> to read <code translate="no" v-pre>6.12</code> as six minutes and twelve seconds. Thanks Iain Anderson and Matthieu Laclau!</li>
+<li>Import Adobe Premiere Pro marker and caption CSV files, including timecodes with semicolons. You can edit the markers and export an Avid Media Composer marker text file (<code translate="no" v-pre>.txt</code>). Thanks Michael Angelo and Orlando Conde!</li>
+<li>Marker Toolbox 2.0 requires a Mac with Apple silicon running macOS 15.6 or later. Marker Toolbox v1.5.3 remains available for Intel Macs running macOS 12.3 or later and Apple silicon Macs running macOS 12.3 through 15.5.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F41E;</span> Bug Fixes:</strong></p>
+<ul>
+<li>Fixed an issue where <strong>Send Back</strong> couldn’t find Final Cut Pro for Creator Studio. The Workflow Extension now sends markers back to the edition of Final Cut Pro you’re working in. Thanks Matt Campbell!</li>
+</ul>
+<hr>
+<h3 id="v153-24">v1.5.3 (24)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Thursday 11th December 2025</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F41E;</span> Bug Fixes:</strong></p>
+<ul>
+<li>Fixed a frame accuracy issue when importing Frame.io comments. Marker Toolbox now uses the selected frame rate to place each marker.</li>
+<li>Added a workaround that sets the Final Cut Pro timecode generator’s <strong>Timecode Base</strong> to match the selected frame rate.</li>
+</ul>
+<hr>
 <h3 id="v152-23">v1.5.2 (23)</h3>
 <p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
 <ul>

@@ -1,5 +1,44 @@
 # Release Notes
 
+### v2.0.0 (25)
+
+**🎉 Released:**
+- Tuesday 22nd December 2026
+
+**🎉 New Features:**
+- You can now edit markers in a table before sending them to your timeline. Use **Find & Replace** to clean up comments and author names across the whole table or just the selected rows. Thanks Chris Hocking!
+- Open Frame.io `.fiojson` files directly from Finder. Control-click a file and choose **Open With → Marker Toolbox**.
+- Choose which version of a Vimeo or Wipster review to import and skip resolved comments. Thanks Moosefuel!
+- Import Cubase and Nuendo CSV files, including dialogue and cue ranges. Thanks Ben Bartlett!
+- Import marker names, types, notes and positions from Marker Data CSV files. Thanks Vigneswaran Rajkumar and Steffan Andrews!
+- Change selected markers to Standard, To-Do, Completed or Chapter in one go. You can also set a default marker type. Thanks samplue and PuzzleHead555!
+- Create title clips with markers, choose how many frames each comment stays visible, or hide the timecode and text overlays while keeping the markers. Thanks Knut Hake, kamilchudacik and Vigneswaran Rajkumar!
+- Shift selected markers by a timecode or frame count, or add or subtract ten hours in one step. Batch changes apply to all exports. The Inspector’s **Timecode Offset** shifts only the FCPXML output. Thanks KenHell!
+- Use Apple Intelligence on eligible Macs running macOS 26 or later, or choose Claude, Codex (OpenAI), Gemini, Grok or a custom OpenAI-compatible server. Thanks Stooovie!
+- With **Manual Copy-Prompt / Paste-JSON**, you can copy a prompt into your preferred AI tool and paste the JSON reply back into Marker Toolbox without setting up an API key in the app. Thanks Kevin Luk!
+
+**🔨 Improvements:**
+- We’ve rewritten Marker Toolbox in Swift 6 and SwiftUI. The standalone app and the Final Cut Pro Workflow Extension now share the same editing workspace.
+- The offline parser keeps continuation lines with the previous timed comment. Turn on **Allow Dot Separator** to read `6.12` as six minutes and twelve seconds. Thanks Iain Anderson and Matthieu Laclau!
+- Import Adobe Premiere Pro marker and caption CSV files, including timecodes with semicolons. You can edit the markers and export an Avid Media Composer marker text file (`.txt`). Thanks Michael Angelo and Orlando Conde!
+- Marker Toolbox 2.0 requires a Mac with Apple silicon running macOS 15.6 or later. Marker Toolbox v1.5.3 remains available for Intel Macs running macOS 12.3 or later and Apple silicon Macs running macOS 12.3 through 15.5.
+
+**🐞 Bug Fixes:**
+- Fixed an issue where **Send Back** couldn’t find Final Cut Pro for Creator Studio. The Workflow Extension now sends markers back to the edition of Final Cut Pro you’re working in. Thanks Matt Campbell!
+
+---
+
+### v1.5.3 (24)
+
+**🎉 Released:**
+- Thursday 11th December 2025
+
+**🐞 Bug Fixes:**
+- Fixed a frame accuracy issue when importing Frame.io comments. Marker Toolbox now uses the selected frame rate to place each marker.
+- Added a workaround that sets the Final Cut Pro timecode generator’s **Timecode Base** to match the selected frame rate.
+
+---
+
 ### v1.5.2 (23)
 
 **🎉 Released:**
