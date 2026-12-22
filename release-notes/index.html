@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851216500636">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851265097505">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../static/favicon.ico" />
-    <link href="../resources/css/retype.css?v=4.6.0.851216500636" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851265097505" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851216500636" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851265097505" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851216500636" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851265097505" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
@@ -293,6 +293,37 @@
 
                 <!-- Page content  -->
 <h1 id="release-notes">Release Notes</h1>
+<h3 id="v200-26">v2.0.0 (26)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Wednesday 23rd December 2026</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F389;</span> New Features:</strong></p>
+<ul>
+<li>Marker Toolbox now always uses Dark Mode to match Final Cut Pro. This includes the standalone app, Settings, sheets, popovers, panels and the Final Cut Pro Workflow Extension.</li>
+<li>The Final Cut Pro Workflow Extension now has a control bar inside the window and switches to a compact layout as you make the window smaller.</li>
+<li>You can now type a frame count directly into the Inspector or use the steppers to adjust it one frame at a time.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F528;</span> Improvements:</strong></p>
+<ul>
+<li>We’ve redesigned the interface for macOS 26, removed the overlapping glass cards from the sidebar and increased the contrast of links and badges in Dark Mode.</li>
+<li>File panels now open as dark sheets without blocking the rest of the app.</li>
+<li>In <strong>Settings → AI Providers</strong>, select a provider on the left to see its settings on the right. The provider’s status updates as soon as you save or remove an API key.</li>
+<li>If you used ChatGPT in Marker Toolbox v1.x, simply enter a new API key. Marker Toolbox no longer tries to import your old key, so you won’t see a prompt to unlock your login keychain to retrieve it.</li>
+<li>You can safely replace a saved API key. Marker Toolbox asks for confirmation before removing a key.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F41E;</span> Bug Fixes:</strong></p>
+<ul>
+<li>Fixed an issue where the sidebar, Inspector and title bar could extend past the top or bottom of the window and cut off controls.</li>
+<li>Restored the missing film icon beside <strong>Apply to Clip</strong> in the sidebar.</li>
+<li>Fixed an issue that made the <strong>Acknowledgements</strong> hard to read in Dark Mode.</li>
+<li>Fixed issues connecting to custom AI servers running locally or remotely. Empty workspaces no longer show a token estimate.</li>
+<li>When you filter the table, <strong>Find &amp; Replace</strong> now searches and replaces text in the same set of rows.</li>
+<li>Fixed issues with <strong>Undo</strong> and exporting while you’re editing a table cell.</li>
+<li>Warning banners and popovers in <strong>Staged Exports</strong> now fit within the available space.</li>
+<li>Marker Toolbox now builds without warnings.</li>
+</ul>
+<hr>
 <h3 id="v200-25">v2.0.0 (25)</h3>
 <p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
 <ul>
